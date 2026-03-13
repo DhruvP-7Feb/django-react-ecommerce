@@ -1,4 +1,4 @@
-# Python
+# Python / Django
 __pycache__/
 *.pyc
 *.pyo
@@ -8,17 +8,25 @@ __pycache__/
 venv/
 .venv/
 
-# Django
+# Django static/media
 staticfiles/
 media/
 
-# React
+# Node / React
 node_modules/
+dist/
 build/
 
-# IDE
+# React environment files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
 .vscode/
 .idea/
 
-# OS
+# OS files
 .DS_Store
+Thumbs.db
